@@ -98,4 +98,4 @@ Motto     : "Always eager to learn new things."
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=NXRts&label=views&color=7c3aed&style=flat-square" />
 </div>
-<!-- 2026-11-30: profile update -->
+<!-- 2026-11-30: metadata refresh -->
