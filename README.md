@@ -73,7 +73,7 @@ Motto     : "Always eager to learn new things."
 ### 📊 Stats / 統計データ
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NXRts&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="150"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NXRts&theme=tokyonight&hide_border=true&v=20261216" alt="GitHub Streak" height="150"/>
 </div>
 
 <div align="center">
