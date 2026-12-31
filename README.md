@@ -98,4 +98,4 @@ Motto     : "Always eager to learn new things."
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=NXRts&label=views&color=7c3aed&style=flat-square" />
 </div>
-<!-- 2026-12-31: closing 2026 chapter -->
+<!-- 2026-12-31: countdown to 2027 -->
